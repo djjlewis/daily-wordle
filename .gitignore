@@ -1,0 +1,9 @@
+# WhatsApp chat exports are private family messages: never commit them
+data/
+*.zip
+
+.DS_Store
+node_modules/
+__pycache__/
+.venv/
+.env
